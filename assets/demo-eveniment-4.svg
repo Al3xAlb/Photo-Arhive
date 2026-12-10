@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#2e3f43"/>
+  <circle cx="180" cy="180" r="110" fill="#e4ad59"/>
+  <circle cx="720" cy="420" r="150" fill="#87978a"/>
+  <path d="M0 520l250-280 190 180 170-140 290 240v80H0z" fill="#1d2a2e"/>
+  <text x="52" y="552" font-family="sans-serif" font-size="22" fill="#edf0e8">PREVIZUALIZARE LOCALĂ</text>
+</svg>

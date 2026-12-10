@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#697e78"/>
+  <rect x="70" y="70" width="760" height="460" rx="8" fill="#e9dfc7"/>
+  <circle cx="450" cy="290" r="150" fill="#c7d0c5"/>
+  <path d="M450 140c82 82 82 218 0 300-82-82-82-218 0-300z" fill="#d79c4d"/>
+  <path d="M300 290c82-82 218-82 300 0-82 82-218 82-300 0z" fill="#6f857b"/>
+  <text x="102" y="112" font-family="sans-serif" font-size="20" fill="#35464a">EVENIMENT DEMONSTRATIV</text>
+</svg>

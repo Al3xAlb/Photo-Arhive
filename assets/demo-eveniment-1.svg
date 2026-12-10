@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#9ba9a0"/>
+  <circle cx="680" cy="155" r="92" fill="#e8c47e"/>
+  <path d="M0 430L210 270l160 118 170-205 360 247v170H0z" fill="#52645c"/>
+  <path d="M0 500c170-74 300-60 430-5 175 74 300 42 470-35v140H0z" fill="#27383d"/>
+  <rect x="52" y="52" width="188" height="42" rx="21" fill="#f4eddc" opacity=".9"/>
+  <text x="76" y="79" font-family="sans-serif" font-size="20" fill="#25343a">EXEMPLU FOTO</text>
+</svg>

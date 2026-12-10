@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#d2c2a2"/>
+  <rect x="0" y="420" width="900" height="180" fill="#6c7e72"/>
+  <circle cx="240" cy="300" r="130" fill="#efb56d"/>
+  <circle cx="240" cy="300" r="82" fill="#f6edd8"/>
+  <path d="M430 600V210l170-140 170 140v390z" fill="#35464a"/>
+  <rect x="510" y="260" width="180" height="210" fill="#b8c2b4"/>
+  <text x="52" y="78" font-family="sans-serif" font-size="24" fill="#35464a">ARHIVĂ · DEMO</text>
+</svg>
